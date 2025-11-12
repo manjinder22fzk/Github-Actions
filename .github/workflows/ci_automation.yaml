@@ -29,4 +29,4 @@ jobs:
               run: pip install pandas
 
             - name: Run Pandas Job
-              uses: python app.py
+              run: python app.py
